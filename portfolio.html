@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>
+            Portfolio Page
+        </title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU" crossorigin="anonymous">
+    </head>
+    <style>
+        iframe {
+            width: 80%;
+            height: 400px;
+            border: none;
+            position: absolute;
+            top: 100px;
+        }
+        table, tr, td {
+            text-align: center;
+            margin: 15px;
+        }
+        .title-frame {
+            background-color: purple;
+            width: 100%;
+            height: 400px;
+            position: absolute;
+        }
+        .centering { 
+            display: flex;
+            justify-content: center;   
+        }
+        .big {
+            font-size: 40px;
+        }
+        a {
+            font-size: 30px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .a-footer{
+            color: black;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 15px;
+        }
+        html, body { height: 100%; }
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #b9264a;
+            position: relative;
+            min-height: 100vh;
+            padding-bottom: 220px;
+        }
+        .page-spacer {
+            height: 1000px;
+        }
+        .nav .nav-item .nav-link{
+            font-family: Arial, Helvetica, sans-serif !important;
+            font-size: 20px !important;
+            color: #df4269 !important;
+            border-color: #b9264a !important;
+            background-color: purple !important;
+            border-radius: 15px;
+        }
+        .nav:hover .nav-item:hover .nav-link:hover{
+            font-family: Arial, Helvetica, sans-serif !important;
+            font-size: 20px !important;
+            color: #df4269 !important;
+            border-color: #b9264a !important;
+            background-color: rgb(59, 6, 59) !important;
+            border-radius: 15px;
+        }
+        button {
+            border-color: #b9264a;
+            background-color:purple;
+            color: #b9264a;
+        }
+        .hr-with-text {
+            display: flex; 
+            align-items: center; 
+            flex-direction: row; 
+            gap: 10px; 
+        }
+        .text-content {
+            flex-grow: 0; 
+            font-weight: bold;
+        }
+        .line {
+            flex-grow: 1; 
+            height: 3px; 
+            background-color: #b9264a; 
+        }
+        .footer{
+            background-color: white;
+            color: black;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            padding: 40px;
+        }
+        ol {
+            font-size: 20px;
+        }
+        ul{
+            gap: 100px;
+        }
+        .text-area {
+            position: absolute;
+            top: 800px;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+    </style>
+    <body>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-/bQdsTh/da6pkI1MST/rWKFNjaCP5gBSY4sEBT38Q/9RBh9AH40zEOg7Hlq2THRZ" crossorigin="anonymous"></script>
+        <header>
+        <h1 style="background-color: white;">
+            <ul class="nav justify-content-center">
+                <li class="nav-item nav-select">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" style="color: white !important; background-color: plum !important" href="portfolio.html">Portfolio</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="signin.html">Sign-in</a>
+                </li>
+            </ul>
+        </h1>
+        </header>
+        <div class="title-frame">
+        </div>
+        <div class="centering">
+            <iframe src="Breana Sinipete '26 Resume-Lab.pdf"></iframe>
+        </div>
+        <div class="container centering text-area">
+            <div class="row">
+                <div class="col-7">
+                    <div class="hr-with-text">
+                        <div class="text-content">Education Section:</div>
+                        <div class="line"></div>
+                    </div>
+                    <p>
+                        Throughout my educational career, my class credits have come from many different colleges. Below are the few that I've attended:
+                    </p>
+                    <table>
+                        <tr>
+                            <td>
+                                <button type="button" class="btn btn-outline-info">
+                                    <a href="https://www.uidaho.edu/">
+                                        <img src="https://www.clipartmax.com/png/full/416-4163041_accomplished-under-presented-by-university-of-idaho-logo.png" height="80" width="240">
+                                    </a> 
+                                </button>
+                            </td>
+                            <td>
+                                This is my current university, I'm currently majoring in computer science. 
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <button type="button" class="btn btn-outline-info">
+                                    <a href="https://www.isu.edu/">
+                                        <img src="https://www.isu.edu/media/libraries/marketing-and-communications/brand/ISU-stacked.png" height="170" width="240">
+                                    </a>
+                                </button>
+                            </td>
+                            <td>
+                                I took dual credit classes in this college to receive an Associates of Arts degree.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <button type="button" class="btn btn-outline-info">
+                                    <a href="https://www.boisestate.edu/">
+                                        <img src="https://adpi.org/wp-content/uploads/2025/03/Boise-State-University-1024x311.png" height="80" width="240">
+                                    </a>
+                                </button>
+                            </td>
+                            <td>
+                                I took dual credit classes in this college to gain computer science credits in high school. 
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+                <div class="col" style="width: 35%; background-color: rgb(108, 10, 108); padding: 10px; border-radius: 10px;">
+                    <div class="hr-with-text">
+                        <div class="text-content">Computer Science Classes Taken/In Progress:</div>
+                        <div class="line"></div>
+                    </div>
+                    <h2>
+                        Computer Science 100 Classes:
+                    </h2>
+                    <ul>
+                        <li>
+                            CS 1120: Computer Science 1
+                        </li>
+                        <li>
+                            CS 1221: Computer Science 2
+                        </li>
+                        <li>
+                            CS 1550: Computer Architecture
+                        </li>
+                    </ul>
+                    <h2>
+                        Computer Science 200 Classes:
+                    </h2>
+                    <ul>
+                        <li>
+                            CS 2100: Programming Languages
+                        </li>
+                        <li>
+                            CS 2230: System Software
+                        </li>
+                        <li>
+                            CS 2240: Operating Systems
+                        </li>
+                    </ul>
+                    <h2>
+                        Computer Science 300 Classes:
+                    </h2>
+                    <ul>
+                        <li>
+                            CS 3195: Analysis of Algorithms
+                        </li>
+                        <li>
+                            CS 3600: Programming Languages
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="page-spacer"></div>
+        <footer>
+            <div class="footer mt-auto">
+                <hr>
+                <div class="row">
+                    <div class="col-sm" style="font: bold; font-size: 30px;">
+                        My Website
+                    </div>
+                    <div class="col-sm">
+                        Contact
+                    </div>  
+                    <div class="col-sm">
+                        More pages
+                    </div>
+                    <div class="col-sm">
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm">
+                        About Breana
+                    </div>
+                    <div class="col-sm">
+                        bxxxx@gmail.com
+                    </div>
+                    <div class="col-sm">
+                        <a href="index.html" class="a-footer">Home</a>
+                    </div>
+                    <div class="col-sm">
+                        <a href="about.html" class="a-footer">About</a>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm a-footer">
+                        <a href="privacy.html" class="a-footer">
+                            Privacy Policy
+                        </a>
+                    </div>
+                    <div class="col-sm">
+                        sini2348@vandals.uidaho.edu
+                    </div>
+                    <div class="col-sm">
+                        <a href="portfolio.html" class="a-footer">Portfolio</a>
+                    </div>
+                    <div class="col-sm">
+                        <a href="contact.html" class="a-footer">Contact</a>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm">
+                        <a href="terms.html" class="a-footer">
+                            Terms and Conditions
+                        </a>
+                    </div>
+                    <div class="col-sm">
+                        208 123-4567
+                    </div>
+                    <div class="col-sm">
+                        <a href="signin.html" class="a-footer">Sign-In</a>
+                    </div>
+                    <div class="col-sm">
+                        <a href="signup.html" class="a-footer">Sign-Up</a>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm">
+                        <a href="cookie.html" class="a-footer">
+                            Cookie Policy
+                        </a>
+                    </div>
+                    <div class="col-sm">
+                    </div>
+                    <div class="col-sm">
+                    </div>
+                    <div class="col-sm">
+                    </div>
+                </div>                         
+            </div>
+        </footer>
+    </body>
+</html>
